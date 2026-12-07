@@ -1,19 +1,24 @@
-# Kevin Maik Pariona Vilca
+![Kevin Maik Pariona Vilca — Portafolio de desarrollo, Ayacucho, Perú](assets/profile-cover.svg)
 
-**Estudiante de Ingeniería de Sistemas · UNSCH · Ayacucho, Perú**
+# Backend e investigación aplicada
 
-Me interesa el desarrollo backend y la investigación reproducible en aprendizaje automático.
+Estudio Ingeniería de Sistemas en la **UNSCH**. Me interesa construir sistemas de gestión y hacer reproducibles los experimentos de aprendizaje automático.
+
+[![Python](https://img.shields.io/badge/Python-37295A?style=flat-square&logo=python&logoColor=white)](https://github.com/kevinpariona27/tumorescerebrales)
+[![TypeScript](https://img.shields.io/badge/TypeScript-244E65?style=flat-square&logo=typescript&logoColor=white)](https://github.com/kevinpariona27/agricultura)
 
 ## Proyectos destacados
 
-### [Tumores cerebrales en tomografía](https://github.com/kevinpariona27/tumorescerebrales)
+### 01 · Tumores cerebrales en tomografía
 
-¿Un modelo que obtiene buenos resultados en sus datos de prueba también funciona con datos de otra fuente? Este estudio compara modelos ligeros de clasificación y contrasta su desempeño interno con una validación externa. El repositorio incluye código, particiones y scripts de análisis para reproducir el estudio.
+**Investigación · Python** — Comparo modelos ligeros de clasificación para ver si el buen desempeño interno se mantiene con datos externos. El repositorio reúne código, particiones y análisis para reproducir el estudio.
 
-**Python** · [Material de reproducción en Zenodo](https://doi.org/10.5281/zenodo.24765848)
+[Ver el código y la metodología](https://github.com/kevinpariona27/tumorescerebrales) · [Material de reproducción en Zenodo](https://doi.org/10.5281/zenodo.24765848)
 
-### [AgroExec · Gestión agrícola](https://github.com/kevinpariona27/agricultura)
+---
 
-Plataforma para registrar parcelas, cultivos, riegos e inventario. Incluye un mapa interactivo de parcelas y reportes de operación.
+### 02 · AgroExec
 
-**TypeScript**
+**Sistema de gestión · TypeScript** — Organiza parcelas, cultivos, riegos e inventario. Incluye un mapa interactivo de parcelas y reportes de operación.
+
+[Ver el repositorio](https://github.com/kevinpariona27/agricultura)

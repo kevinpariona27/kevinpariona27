@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="340" viewBox="0 0 1000 340" role="img" aria-labelledby="title">
+  <title id="title">Kevin Maik Pariona Vilca</title>
+  <defs>
+    <linearGradient id="background" x2="1" y2="1" gradientUnits="objectBoundingBox">
+      <stop stop-color="#121726"/><stop offset="1" stop-color="#20213b"/>
+    </linearGradient>
+    <linearGradient id="line" x2="1" y2="1" gradientUnits="objectBoundingBox">
+      <stop stop-color="#83f3d4"/><stop offset="1" stop-color="#c4a5ff"/>
+    </linearGradient>
+    <pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse">
+      <path d="M28 0H0V28" fill="none" stroke="#b4a6ed" stroke-opacity=".14"/>
+    </pattern>
+    <clipPath id="frame"><rect width="1000" height="340" rx="24"/></clipPath>
+  </defs>
+  <g clip-path="url(#frame)">
+    <rect width="1000" height="340" fill="url(#background)"/>
+    <path d="M594 0H1000V340H594Z" fill="url(#grid)"/>
+    <path d="M594 0V340" stroke="#b4a6ed" stroke-opacity=".2"/>
+    <g transform="translate(790 168)" fill="none" stroke-linejoin="round">
+      <path d="M0-120 150-42 0 36-150-42Z" fill="#292942" stroke="#bda7ff" stroke-width="2"/>
+      <path d="M-150-9 0 69 150-9M-150 24 0 102 150 24" stroke="url(#line)" stroke-width="2.5"/>
+      <path d="M-150 50 0 128 150 50" stroke="#7be8ca" stroke-opacity=".35"/>
+      <path d="M-103-42-52-68 0-42 55-70 103-45M0-42 47-18 87-39" stroke="#83f3d4" stroke-width="3"/>
+      <circle cx="-103" cy="-42" r="6" fill="#83f3d4"/>
+      <circle cx="0" cy="-42" r="7" fill="#f7f4ff"/>
+      <circle cx="103" cy="-45" r="6" fill="#c4a5ff"/>
+    </g>
+    <path d="M56 52H102" stroke="#83f3d4" stroke-width="4" stroke-linecap="round"/>
+    <text x="56" y="91" fill="#83f3d4" font-family="monospace" font-size="25" letter-spacing="3" font-weight="700">PORTAFOLIO / DEV</text>
+    <g fill="#f7f4ff" font-family="system-ui, 'Segoe UI', sans-serif" font-size="74" font-weight="750" letter-spacing="-2">
+      <text x="52" y="181">Kevin Maik</text>
+      <text x="52" y="254">Pariona Vilca</text>
+    </g>
+    <text x="56" y="305" fill="#d0c8ef" font-family="monospace" font-size="24">AYACUCHO, PERÚ</text>
+  </g>
+</svg>
