@@ -20,6 +20,14 @@ Desarrollo software para organizar procesos y datos. Trabajo en sistemas de gest
   <a href="https://github.com/kevinpariona27/agricultura"><img src="assets/typescript.svg" alt="TypeScript · Sistemas de gestión"></a>
 </p>
 
+**Frontend:** `React` · `Tailwind CSS`
+
+**Backend:** `Node.js` · `PHP` · `Laravel` · `Cloudflare Workers`
+
+**Bases de datos:** `MySQL` · `Cloudflare D1`
+
+**Pruebas y automatización:** `Playwright` · `PHPStan` · `GitHub Actions`
+
 ---
 
 ## Proyectos destacados
