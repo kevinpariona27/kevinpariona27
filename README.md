@@ -4,8 +4,8 @@
 
 Estudio Ingeniería de Sistemas en la **UNSCH**. Me interesa construir sistemas de gestión y hacer reproducibles los experimentos de aprendizaje automático.
 
-[![Python](https://img.shields.io/badge/Python-37295A?style=flat-square&logo=python&logoColor=white)](https://github.com/kevinpariona27/tumorescerebrales)
-[![TypeScript](https://img.shields.io/badge/TypeScript-244E65?style=flat-square&logo=typescript&logoColor=white)](https://github.com/kevinpariona27/agricultura)
+[![Python](assets/python.svg)](https://github.com/kevinpariona27/tumorescerebrales)
+[![TypeScript](assets/typescript.svg)](https://github.com/kevinpariona27/agricultura)
 
 ## Proyectos destacados
 
