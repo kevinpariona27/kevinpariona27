@@ -15,18 +15,16 @@ Desarrollo software para organizar procesos y datos. Trabajo en sistemas de gest
 
 ## Tecnologías
 
-<p align="center">
-  <a href="https://github.com/kevinpariona27/tumorescerebrales"><img src="assets/python.svg" alt="Python · Investigación aplicada"></a>
-  <a href="https://github.com/kevinpariona27/agricultura"><img src="assets/typescript.svg" alt="TypeScript · Sistemas de gestión"></a>
-</p>
+<p align="center"><strong>Lenguajes y frontend</strong></p>
+<p align="center"><img src="https://skillicons.dev/icons?i=python,ts,react,tailwind&amp;theme=dark&amp;perline=5" alt="Python, TypeScript, React y Tailwind CSS"></p>
 
-**Frontend:** `React` · `Tailwind CSS`
+<p align="center"><strong>Backend y bases de datos</strong></p>
+<p align="center"><img src="https://skillicons.dev/icons?i=nodejs,php,laravel,mysql,cloudflare&amp;theme=dark&amp;perline=5" alt="Node.js, PHP, Laravel, MySQL y Cloudflare Workers"></p>
 
-**Backend:** `Node.js` · `PHP` · `Laravel` · `Cloudflare Workers`
+<p align="center"><strong>Herramientas y automatización</strong></p>
+<p align="center"><img src="https://skillicons.dev/icons?i=git,githubactions&amp;theme=dark&amp;perline=5" alt="Git y GitHub Actions"></p>
 
-**Bases de datos:** `MySQL` · `Cloudflare D1`
-
-**Pruebas y automatización:** `Playwright` · `PHPStan` · `GitHub Actions`
+<p align="center"><strong>También uso:</strong> <code>Cloudflare D1</code> · <code>Playwright</code> · <code>PHPStan</code></p>
 
 ---
 
