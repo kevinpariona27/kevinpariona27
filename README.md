@@ -1,24 +1,61 @@
-![Kevin Maik Pariona Vilca — Portafolio de desarrollo, Ayacucho, Perú](assets/profile-cover.svg)
+<p align="center">
+  <img width="100%" src="assets/profile-cover.svg" alt="Kevin Maik Pariona Vilca — Backend, software e investigación aplicada">
+</p>
 
-# Backend e investigación aplicada
-
-Estudio Ingeniería de Sistemas en la **UNSCH**. Me interesa construir sistemas de gestión y hacer reproducibles los experimentos de aprendizaje automático.
-
-[![Python](assets/python.svg)](https://github.com/kevinpariona27/tumorescerebrales)
-[![TypeScript](assets/typescript.svg)](https://github.com/kevinpariona27/agricultura)
-
-## Proyectos destacados
-
-### 01 · Tumores cerebrales en tomografía
-
-**Investigación · Python** — Comparo modelos ligeros de clasificación para ver si el buen desempeño interno se mantiene con datos externos. El repositorio reúne código, particiones y análisis para reproducir el estudio.
-
-[Ver el código y la metodología](https://github.com/kevinpariona27/tumorescerebrales) · [Material de reproducción en Zenodo](https://doi.org/10.5281/zenodo.24765848)
+<p align="center"><strong>Desarrollo backend · Sistemas de gestión · Investigación reproducible</strong></p>
 
 ---
 
-### 02 · AgroExec
+## 👨‍💻 Sobre mí
 
-**Sistema de gestión · TypeScript** — Organiza parcelas, cultivos, riegos e inventario. Incluye un mapa interactivo de parcelas y reportes de operación.
+Desarrollo software para organizar procesos y datos. Trabajo en sistemas de gestión y en investigación reproducible sobre clasificación de imágenes médicas.
 
-[Ver el repositorio](https://github.com/kevinpariona27/agricultura)
+- **Software:** sistemas de gestión, inventario y visualización geográfica.
+- **Investigación aplicada:** comparación de modelos, separación de datos y validación externa.
+
+## 🛠️ Tecnologías
+
+<p align="center">
+  <a href="https://github.com/kevinpariona27/tumorescerebrales"><img src="assets/python.svg" alt="Python · Investigación aplicada"></a>
+  <a href="https://github.com/kevinpariona27/agricultura"><img src="assets/typescript.svg" alt="TypeScript · Sistemas de gestión"></a>
+</p>
+
+---
+
+## 🚀 Proyectos destacados
+
+<details open>
+<summary><strong>01 · Tumores cerebrales en tomografía</strong></summary>
+
+Comparo modelos ligeros de clasificación para ver si su desempeño se mantiene con datos externos. El repositorio reúne código, particiones y scripts de análisis para reproducir el estudio.
+
+**Python · Visión por computadora · Validación externa**
+
+[Ver código y metodología](https://github.com/kevinpariona27/tumorescerebrales) · [Material de reproducción en Zenodo](https://doi.org/10.5281/zenodo.24765848)
+
+</details>
+
+<details open>
+<summary><strong>02 · AgroExec</strong></summary>
+
+Plataforma de gestión agrícola para registrar parcelas, cultivos, riegos e inventario. Incluye un mapa interactivo y reportes de operación.
+
+**TypeScript · Gestión agrícola · Mapas interactivos**
+
+[Ver repositorio](https://github.com/kevinpariona27/agricultura)
+
+</details>
+
+---
+
+## Otros proyectos
+
+### EVAL · I.E. Nuestra Señora de las Mercedes
+
+Desarrollo full stack de una plataforma educativa para operar en la red local del colegio. Incorporé el catálogo de laboratorios y 21 simuladores de ciencias, rediseñé el panel de alumnos para tablets y contribuí a los controles de acceso, al rendimiento del backend y a las pruebas automatizadas por rol.
+
+**React · TypeScript · PHP/Laravel · MySQL · Playwright**
+
+### Gym Galeno · Repositorio privado
+
+Sistema de gestión para un gimnasio: membresías, pagos y caja, control de ingreso por QR y rutinas de entrenamiento. **React · TypeScript · Cloudflare Workers · D1.**
