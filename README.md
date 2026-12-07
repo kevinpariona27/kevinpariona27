@@ -6,14 +6,14 @@
 
 ---
 
-## 👨‍💻 Sobre mí
+## Sobre mí
 
 Desarrollo software para organizar procesos y datos. Trabajo en sistemas de gestión y en investigación reproducible sobre clasificación de imágenes médicas.
 
 - **Software:** sistemas de gestión, inventario y visualización geográfica.
 - **Investigación aplicada:** comparación de modelos, separación de datos y validación externa.
 
-## 🛠️ Tecnologías
+## Tecnologías
 
 <p align="center">
   <a href="https://github.com/kevinpariona27/tumorescerebrales"><img src="assets/python.svg" alt="Python · Investigación aplicada"></a>
@@ -22,7 +22,7 @@ Desarrollo software para organizar procesos y datos. Trabajo en sistemas de gest
 
 ---
 
-## 🚀 Proyectos destacados
+## Proyectos destacados
 
 <details open>
 <summary><strong>01 · Tumores cerebrales en tomografía</strong></summary>
